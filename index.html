@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yummy</title>
+    <link rel="shortcut icon" href="./imgs/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+
+<body>
+
+    <!-- Overlay -->
+    <div id="overlay"></div>
+
+    <!-- Side Menu -->
+    <div class="side-nav">
+        <div class="nav-header">
+            <i id="closeNav" class="fa-solid fa-xmark close-icon"></i>
+        </div>
+
+        <ul class="nav-links">
+            <li onclick="openSearch()">Search</li>
+            <li onclick="getCategories()">Categories</li>
+            <li onclick="getAreas()">Area</li>
+            <li onclick="getIngredients()">Ingredients</li>
+            <li onclick="openContact()">Contact Us</li>
+        </ul>
+    </div>
+
+    <!-- Open Menu Icon -->
+    <i id="openNav" class="fa-solid fa-bars open-icon"></i>
+
+    <!-- Main Content -->
+    <div class="container py-5">
+        <div id="dataRow" class="row g-4"></div>
+    </div>
+
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
